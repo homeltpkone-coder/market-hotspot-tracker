@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T10:29:02.348Z",
+  "asOf": "2026-12-18T16:26:23.138Z",
   "indices": [
     {
       "code": "000001",
@@ -43,167 +43,153 @@
     {
       "code": "NDX",
       "name": "纳斯达克",
-      "price": 24420.18,
-      "pct": 4.14,
-      "change": 971.68,
-      "volume": 8404252416,
+      "price": 24719.41,
+      "pct": 1.23,
+      "change": 299.23,
+      "volume": 3523063280,
       "amount": 0,
-      "high": 24424.71,
-      "low": 23860.51,
-      "open": 23881.12,
-      "prev": 23448.5
+      "high": 24738.38,
+      "low": 24312.74,
+      "open": 24399.77,
+      "prev": 24420.18
     },
     {
       "code": "SPX",
       "name": "标普500",
-      "price": 7196.6,
-      "pct": 3.19,
-      "change": 222.52,
-      "volume": 3704625168,
+      "price": 7290.4,
+      "pct": 1.3,
+      "change": 93.8,
+      "volume": 1276227680,
       "amount": 0,
-      "high": 7198.5,
-      "low": 7055.47,
-      "open": 7055.47,
-      "prev": 6974.08
+      "high": 7292.9,
+      "low": 7181.06,
+      "open": 7199.26,
+      "prev": 7196.6
     }
   ],
   "tech": [
     {
       "code": "NVDA",
       "name": "英伟达",
-      "price": 137.77,
-      "pct": 11.75,
-      "change": 14.49,
-      "volume": 391140000,
-      "amount": 52914092800,
-      "high": 138.46,
-      "low": 130.35,
-      "open": 130.405,
-      "prev": 123.28
+      "price": 137.19,
+      "pct": -0.42,
+      "change": -0.58,
+      "volume": 119914714,
+      "amount": 16351125248,
+      "high": 137.93,
+      "low": 134.57,
+      "open": 137.65,
+      "prev": 137.77
     },
     {
       "code": "AMD",
       "name": "超威半导体",
-      "price": 507.18,
-      "pct": 11.6,
-      "change": 52.73,
-      "volume": 31412331,
-      "amount": 15555634432,
-      "high": 509.38,
-      "low": 471.92,
-      "open": 473.09,
-      "prev": 454.45
+      "price": 503.18,
+      "pct": -0.79,
+      "change": -4,
+      "volume": 11572554,
+      "amount": 5789186304,
+      "high": 506.5,
+      "low": 491.24,
+      "open": 502.21,
+      "prev": 507.18
     },
     {
       "code": "MSFT",
       "name": "微软",
-      "price": 439.2,
-      "pct": 4,
-      "change": 16.91,
-      "volume": 35647593,
-      "amount": 15635088640,
-      "high": 441.96,
-      "low": 430.91,
-      "open": 431.29,
-      "prev": 422.29
+      "price": 450.135,
+      "pct": 2.49,
+      "change": 10.935,
+      "volume": 13382188,
+      "amount": 5964832000,
+      "high": 451.06,
+      "low": 441.78,
+      "open": 445,
+      "prev": 439.2
     },
     {
       "code": "AAPL",
       "name": "苹果",
-      "price": 328.73,
-      "pct": 0.66,
-      "change": 2.16,
-      "volume": 62634391,
-      "amount": 20561323776,
-      "high": 329.9,
-      "low": 324.96,
-      "open": 326.05,
-      "prev": 326.57
+      "price": 337.59,
+      "pct": 2.7,
+      "change": 8.86,
+      "volume": 26862598,
+      "amount": 8926201600,
+      "high": 337.71,
+      "low": 326.33,
+      "open": 331.94,
+      "prev": 328.73
     },
     {
       "code": "AVGO",
       "name": "博通",
-      "price": 389.05,
-      "pct": 7.87,
-      "change": 28.37,
-      "volume": 42660457,
-      "amount": 16364923648,
-      "high": 389.64,
-      "low": 368,
-      "open": 369.905,
-      "prev": 360.68
+      "price": 388.625,
+      "pct": -0.11,
+      "change": -0.425,
+      "volume": 12381187,
+      "amount": 4781822464,
+      "high": 390.65,
+      "low": 381.96,
+      "open": 385.4,
+      "prev": 389.05
     },
     {
       "code": "MU",
       "name": "美光科技",
-      "price": 859.81,
-      "pct": 7.24,
-      "change": 58.02,
-      "volume": 52548264,
-      "amount": 43730995200,
-      "high": 877,
-      "low": 811.67,
-      "open": 816.645,
-      "prev": 801.79
+      "price": 784.137,
+      "pct": -8.8,
+      "change": -75.673,
+      "volume": 28709919,
+      "amount": 22514377216,
+      "high": 804,
+      "low": 764.38,
+      "open": 797.82,
+      "prev": 859.81
     },
     {
       "code": "TSLA",
       "name": "特斯拉",
-      "price": 376.03,
-      "pct": 3.43,
-      "change": 12.47,
-      "volume": 26672902,
-      "amount": 10031066368,
-      "high": 381.13,
-      "low": 371.08,
-      "open": 373.045,
-      "prev": 363.56
+      "price": 391.089,
+      "pct": 4,
+      "change": 15.059,
+      "volume": 20342301,
+      "amount": 7837208576,
+      "high": 392.71,
+      "low": 374.591,
+      "open": 375.465,
+      "prev": 376.03
     },
     {
       "code": "GOOGL",
       "name": "谷歌-A",
-      "price": 279.92,
-      "pct": 5.23,
-      "change": 13.92,
-      "volume": 36454461,
-      "amount": 10137889792,
-      "high": 280.85,
-      "low": 270.91,
-      "open": 271.09,
-      "prev": 266
+      "price": 281.52,
+      "pct": 0.57,
+      "change": 1.6,
+      "volume": 13762378,
+      "amount": 3840684784,
+      "high": 282.47,
+      "low": 276.03,
+      "open": 279.32,
+      "prev": 279.92
     },
     {
       "code": "META",
       "name": "Meta Platforms Inc-A",
-      "price": 703.8,
-      "pct": 3.82,
-      "change": 25.89,
-      "volume": 17005484,
-      "amount": 11965891584,
-      "high": 712.45,
-      "low": 687.5,
-      "open": 692.03,
-      "prev": 677.91
+      "price": 712.3,
+      "pct": 1.21,
+      "change": 8.5,
+      "volume": 5370718,
+      "amount": 3821232400,
+      "high": 716.38,
+      "low": 706.702,
+      "open": 710.085,
+      "prev": 703.8
     }
   ],
   "themes": [
     {
-      "name": "AI 算力",
-      "score": 102,
-      "capital": "强",
-      "heat": "升温",
-      "chain": "GPU、服务器、光模块、液冷、电源、数据中心"
-    },
-    {
-      "name": "半导体/HBM/先进封装",
-      "score": 96,
-      "capital": "中强",
-      "heat": "升温",
-      "chain": "HBM、先进封装、设备、材料、存储"
-    },
-    {
       "name": "端侧 AI / 消费电子",
-      "score": 69,
+      "score": 61,
       "capital": "中强",
       "heat": "升温",
       "chain": "AI 手机、AI PC、端侧芯片、存储、模组"
@@ -212,8 +198,15 @@
       "name": "数据中心电力/液冷",
       "score": 56,
       "capital": "中",
-      "heat": "升温",
+      "heat": "观察",
       "chain": "配电、电源、储能、液冷、IDC"
+    },
+    {
+      "name": "AI 算力",
+      "score": 54,
+      "capital": "中",
+      "heat": "观察",
+      "chain": "GPU、服务器、光模块、液冷、电源、数据中心"
     },
     {
       "name": "机器人",
@@ -221,6 +214,13 @@
       "capital": "中",
       "heat": "观察",
       "chain": "减速器、丝杠、传感器、控制器、本体"
+    },
+    {
+      "name": "半导体/HBM/先进封装",
+      "score": 48,
+      "capital": "中",
+      "heat": "观察",
+      "chain": "HBM、先进封装、设备、材料、存储"
     }
   ]
 }
